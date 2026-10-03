@@ -1,6 +1,6 @@
 # Page 2: Finding Nearby Devices — LAN Discovery
 
-[← Previous: The Big Picture](./01-big-picture.md) | [Back to Index](./00-index.md) | [Next: Pairing & Security →](./03-pairing-and-security.md)
+[← Previous: The Big Picture](01-big-picture) | [🏠 Back to Home](Home) | [Next: Pairing & Security →](03-pairing-and-security)
 
 ---
 
@@ -60,4 +60,4 @@ When you turn off your TV or exit the app, the TV sends a "Goodbye" signal on th
 
 ---
 
-[← Previous: The Big Picture](./01-big-picture.md) | [Back to Index](./00-index.md) | [Next: Pairing & Security →](./03-pairing-and-security.md)
+[← Previous: The Big Picture](01-big-picture) | [🏠 Back to Home](Home) | [Next: Pairing & Security →](03-pairing-and-security)

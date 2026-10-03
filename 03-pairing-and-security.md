@@ -1,6 +1,6 @@
 # Page 3: Pairing & Security — QR Codes & 6-Digit PINs
 
-[← Previous: Finding Nearby Devices](./02-finding-devices.md) | [Back to Index](./00-index.md) | [Next: Messages & Receipts →](./04-messages-and-protocol.md)
+[← Previous: Finding Nearby Devices](02-finding-devices) | [🏠 Back to Home](Home) | [Next: Messages & Receipts →](04-messages-and-protocol)
 
 ---
 
@@ -86,4 +86,4 @@ You can easily remove paired devices anytime from the TV Settings screen.
 
 ---
 
-[← Previous: Finding Nearby Devices](./02-finding-devices.md) | [Back to Index](./00-index.md) | [Next: Messages & Receipts →](./04-messages-and-protocol.md)
+[← Previous: Finding Nearby Devices](02-finding-devices) | [🏠 Back to Home](Home) | [Next: Messages & Receipts →](04-messages-and-protocol)

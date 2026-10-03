@@ -1,6 +1,6 @@
 # Page 4: Sending Data — Messages & Acknowledgments
 
-[← Previous: Pairing & Security](./03-pairing-and-security.md) | [Back to Index](./00-index.md) | [Next: Developer Guide →](./05-developer-guide.md)
+[← Previous: Pairing & Security](03-pairing-and-security) | [🏠 Back to Home](Home) | [Next: Developer Guide →](05-developer-guide)
 
 ---
 
@@ -76,4 +76,4 @@ To detect disconnected devices quickly, Clipboard Sharer uses **Heartbeats**:
 
 ---
 
-[← Previous: Pairing & Security](./03-pairing-and-security.md) | [Back to Index](./00-index.md) | [Next: Developer Guide →](./05-developer-guide.md)
+[← Previous: Pairing & Security](03-pairing-and-security) | [🏠 Back to Home](Home) | [Next: Developer Guide →](05-developer-guide)

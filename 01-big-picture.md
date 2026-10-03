@@ -1,6 +1,6 @@
 # Page 1: The Big Picture — How It All Works
 
-[← Back to Index](./00-index.md) | [Next: Finding Nearby Devices →](./02-finding-devices.md)
+[🏠 Back to Home](Home) | [Next: Finding Nearby Devices →](02-finding-devices)
 
 ---
 
@@ -75,4 +75,4 @@ In the Clipboard Sharer system, every device has a clear role:
 
 ---
 
-[← Back to Index](./00-index.md) | [Next: Finding Nearby Devices →](./02-finding-devices.md)
+[🏠 Back to Home](Home) | [Next: Finding Nearby Devices →](02-finding-devices)

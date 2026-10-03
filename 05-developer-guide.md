@@ -1,6 +1,6 @@
 # Page 5: Developer Guide — How to Use the Code
 
-[← Previous: Messages & Receipts](./04-messages-and-protocol.md) | [Back to Index](./00-index.md)
+[← Previous: Messages & Receipts](04-messages-and-protocol) | [🏠 Back to Home](Home)
 
 ---
 
@@ -168,12 +168,12 @@ fvm flutter test
 ```
 
 ### Key Test Files:
-- [`test/models_test.dart`](file:///e:/cross_share/packages/clipboard_networking/test/models_test.dart): Data structures & JSON conversions.
-- [`test/protocol_test.dart`](file:///e:/cross_share/packages/clipboard_networking/test/protocol_test.dart): Envelope serialization & message types.
-- [`test/pairing_test.dart`](file:///e:/cross_share/packages/clipboard_networking/test/pairing_test.dart): PIN validation & session expiry.
-- [`test/websocket_transport_test.dart`](file:///e:/cross_share/packages/clipboard_networking/test/websocket_transport_test.dart): Real loopback WebSocket communication.
-- [`test/clipboard_services_test.dart`](file:///e:/cross_share/packages/clipboard_networking/test/clipboard_services_test.dart): End-to-end QR & PIN flows.
+- [`test/models_test.dart`](https://github.com/Indresh10/clipboard_networking/blob/main/test/models_test.dart): Data structures & JSON conversions.
+- [`test/protocol_test.dart`](https://github.com/Indresh10/clipboard_networking/blob/main/test/protocol_test.dart): Envelope serialization & message types.
+- [`test/pairing_test.dart`](https://github.com/Indresh10/clipboard_networking/blob/main/test/pairing_test.dart): PIN validation & session expiry.
+- [`test/websocket_transport_test.dart`](https://github.com/Indresh10/clipboard_networking/blob/main/test/websocket_transport_test.dart): Real loopback WebSocket communication.
+- [`test/clipboard_services_test.dart`](https://github.com/Indresh10/clipboard_networking/blob/main/test/clipboard_services_test.dart): End-to-end QR & PIN flows.
 
 ---
 
-[← Previous: Messages & Receipts](./04-messages-and-protocol.md) | [Back to Index](./00-index.md)
+[← Previous: Messages & Receipts](04-messages-and-protocol) | [🏠 Back to Home](Home)
