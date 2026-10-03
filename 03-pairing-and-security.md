@@ -21,20 +21,20 @@ To keep your TV safe, **Clipboard Sharer requires a one-time pairing process**.
 For smartphones (Android phones and iPhones/iPads), pairing is as simple as scanning a QR code off your TV screen.
 
 ```text
-[ Android TV Screen ]                       [ Smartphone ]
-┌─────────────────────────┐                 ┌────────────────┐
-│  Pair New Device        │                 │  Scan QR Code  │
-│                         │                 │   ┌────────┐   │
-│   ┌───────────────┐     │  📷 Camera      │   │  📷   │   │
-│   │ █▀▀▀▀█ ▄ █▀▀▀▀█ │     │ ─────────────►│   │  (QR)  │   │
-│   │ █ ██ █ █ █ ██ █ │     │ Scans Code    │   └────────┘   │
-│   │ ▀▀▀▀▀▀ ▀ ▀▀▀▀▀▀ │     │               └────────────────┘
-│   └───────────────┘     │                         │
-│                         │                         ▼
-│ 6-Digit Code: 482910    │              Pair Request Sent!
-└─────────────────────────┘                         │
-             │                                      │
-             └─────── Exchange Auth Token ──────────┘
+[ Android TV Screen ]                            [ Smartphone ]
+┌───────────────────────────┐                 ┌────────────────┐
+│  Pair New Device          │                 │  Scan QR Code  │
+│                           │                 │   ┌────────┐   │
+│   ┌─────────────────┐     │  📷 Camera      │   │  📷   │   │
+│   │ █▀▀▀▀█ ▄ █▀▀▀▀█ │     │ ─────────────►  │   │  (QR)  │   │
+│   │ █ ██ █ █ █ ██ █ │     │ Scans Code      │   └────────┘   │
+│   │ ▀▀▀▀▀▀ ▀ ▀▀▀▀▀▀ │     │                 └────────────────┘
+│   └─────────────────┘     │                         │
+│                           │                          ▼
+│ 6-Digit Code: 482910      │              Pair Request Sent!
+└───────────────────────────┘                         │
+             │                                        │
+             └─────── Exchange Auth Token ────────────┘
 ```
 
 1. You click **"Pair Device"** on your TV.
@@ -78,7 +78,7 @@ This prevents replay attacks — even if someone intercepted the PIN code, it ca
 ## 🔁 Future Connections: No Need to Pair Again!
 
 Once a device is paired:
-1. The TV gives your phone/PC a unique **256-bit Authorization Token**.
+1. The TV gives your phone/PC a unique **256-bit Authorisation Token**.
 2. Both devices remember this token safely in local storage.
 3. Next time you copy text and tap "Send", your phone presents its saved token, and the TV accepts the text immediately without asking for a code again!
 
