@@ -10,7 +10,7 @@ This page explains how developers can integrate the `clipboard_networking` packa
 
 ---
 
-## 💻 1. Android TV Receiver Integration (`spec-2-android-tv.md`)
+## 💻 1. Android TV Receiver Integration
 
 Use `ClipboardSharerReceiver` inside the TV UI or IME state manager.
 
@@ -40,7 +40,7 @@ class TvNetworkingController {
     });
   }
 
-  // 4. Called when user opens the "Pair New Device" TV screen
+  // 4. Called when the user opens the "Pair New Device" TV screen
   Future<PairingPayload> showPairingScreen() async {
     final payload = await _receiver.startPairing();
     
@@ -59,7 +59,7 @@ class TvNetworkingController {
 
 ---
 
-## 📱 2. Mobile App Integration (`spec-3-mobile-apps.md`)
+## 📱 2. Mobile App Integration
 
 Use `ClipboardSharerClient` inside the Android/iOS Flutter app.
 
@@ -77,7 +77,7 @@ class MobileNetworkingController {
     );
   }
 
-  // Called when camera scans the QR code from the Android TV screen
+  // Called when the camera scans the QR code from the Android TV screen
   Future<bool> handleQrCodeScan(String scannedQrText) async {
     final payload = PairingPayload.tryFromQrString(scannedQrText);
     if (payload == null) {
@@ -112,9 +112,9 @@ class MobileNetworkingController {
 
 ---
 
-## 🖥️ 3. Windows Desktop Integration (`spec-4-windows-desktop.md`)
+## 🖥️ 3. Windows Desktop Integration
 
-Use `ClipboardSharerClient` to discover TVs and pair via 6-digit PIN.
+Use `ClipboardSharerClient` to discover TVs and pair via a 6-digit PIN.
 
 ```dart
 import 'package:clipboard_networking/clipboard_networking.dart';
